@@ -1,0 +1,165 @@
+{
+  "id": "saas-startup",
+  "template": {
+    "generalSettings": {
+      "brandName": "YourApp",
+      "industry": "Technology/Software",
+      "colorScheme": "Blue & White (Professional)",
+      "style": "Tech/SaaS",
+      "techStack": "React + TypeScript",
+      "primaryCTA": "Start Free Trial",
+      "targetAudience": "small to medium businesses looking for productivity solutions"
+    },
+    "activeSections": [
+      {
+        "id": "navigation-1",
+        "type": "navigation",
+        "config": {
+          "showLogo": true,
+          "logoPosition": "left",
+          "logoSize": "medium",
+          "showNavigation": true,
+          "navigationPosition": "center",
+          "navigationStyle": "horizontal",
+          "showCTA": true,
+          "ctaPosition": "right",
+          "ctaStyle": "primary",
+          "ctaText": "Start Free Trial",
+          "mobileMenu": "hamburger",
+          "mobileLogoPosition": "left"
+        },
+        "order": 0,
+        "visible": true
+      },
+      {
+        "id": "hero-1",
+        "type": "hero",
+        "config": {
+          "layoutType": "split",
+          "contentAlignment": "left",
+          "heightType": "auto",
+          "showHeadline": true,
+          "headlineSize": "extra-large",
+          "showSubtitle": true,
+          "showDescription": true,
+          "visualType": "image",
+          "visualPosition": "right",
+          "showPrimaryCTA": true,
+          "primaryCTAText": "Start Free Trial",
+          "showSecondaryCTA": true,
+          "secondaryCTAText": "Watch Demo",
+          "ctaLayout": "horizontal",
+          "enableAnimations": true,
+          "animationType": "fade-up",
+          "backgroundOverlay": false
+        },
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "features-1",
+        "type": "features",
+        "config": {
+          "layoutType": "grid",
+          "columns": "3",
+          "alignment": "center",
+          "showIcons": true,
+          "iconStyle": "filled",
+          "showImages": false,
+          "showDescriptions": true,
+          "cardStyle": "elevated",
+          "hoverEffects": true,
+          "spacing": "normal"
+        },
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "pricing-1",
+        "type": "pricing",
+        "config": {
+          "layoutType": "cards",
+          "columns": "3",
+          "alignment": "center",
+          "showPopularBadge": true,
+          "popularBadgeText": "Most Popular",
+          "showAnnualDiscount": true,
+          "discountPercentage": 20,
+          "showFeatureList": true,
+          "featureStyle": "checkmarks",
+          "ctaStyle": "primary",
+          "ctaText": "Start Free Trial",
+          "showSecondaryAction": false,
+          "showBillingToggle": true,
+          "defaultBilling": "monthly",
+          "showCurrency": true,
+          "currencySymbol": "$"
+        },
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "testimonials-1",
+        "type": "testimonials",
+        "config": {
+          "layoutType": "grid",
+          "columns": "3",
+          "showPhotos": true,
+          "photoStyle": "circle",
+          "showCompanyLogos": true,
+          "showRatings": true,
+          "showJobTitles": true,
+          "quoteStyle": "quotes",
+          "includeVideoTestimonials": false
+        },
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "contact-1",
+        "type": "contact",
+        "config": {
+          "layoutType": "banner",
+          "backgroundStyle": "gradient",
+          "showContactForm": false,
+          "showContactInfo": false,
+          "showSocialLinks": true,
+          "socialStyle": "icons",
+          "socialPlatforms": ["twitter", "linkedin", "facebook"],
+          "showPrimaryCTA": true,
+          "primaryCTAText": "Start Free Trial",
+          "showSecondaryCTA": true,
+          "secondaryCTAText": "Contact Sales",
+          "ctaLayout": "horizontal"
+        },
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "footer-1",
+        "type": "footer",
+        "config": {
+          "layoutType": "multi-column",
+          "columns": "4",
+          "alignment": "left",
+          "showLogo": true,
+          "logoPosition": "left",
+          "showTagline": true,
+          "showCopyright": true,
+          "showNavigation": true,
+          "navigationStyle": "grouped",
+          "linkCategories": ["company", "products", "support", "legal"],
+          "showSocialLinks": true,
+          "socialPosition": "top-right",
+          "socialStyle": "icons",
+          "showLegalLinks": true,
+          "legalPosition": "bottom",
+          "legalLinks": ["privacy", "terms", "security"],
+          "showNewsletter": false
+        },
+        "order": 6,
+        "visible": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "id": "hero",
+  "name": "Hero Section",
+  "description": "Main banner/header section with flexible layout options",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Overall section layout and structure",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "centered",
+          "options": [
+            {
+              "id": "centered",
+              "label": "Centered",
+              "value": "centered",
+              "description": "Content centered on the page"
+            },
+            {
+              "id": "split",
+              "label": "Split Layout",
+              "value": "split",
+              "description": "Content and visual side by side"
+            },
+            {
+              "id": "full-width",
+              "label": "Full Width",
+              "value": "full-width",
+              "description": "Content spans full width"
+            }
+          ]
+        },
+        {
+          "id": "contentAlignment",
+          "label": "Content Alignment",
+          "type": "select",
+          "defaultValue": "center",
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "heightType",
+          "label": "Section Height",
+          "type": "select",
+          "defaultValue": "viewport",
+          "options": [
+            {
+              "id": "compact",
+              "label": "Compact",
+              "value": "compact",
+              "description": "Minimal height"
+            },
+            {
+              "id": "medium",
+              "label": "Medium",
+              "value": "medium",
+              "description": "Standard height"
+            },
+            {
+              "id": "viewport",
+              "label": "Full Viewport",
+              "value": "viewport",
+              "description": "Full screen height"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "label": "Content",
+      "description": "Text content and messaging",
+      "fields": [
+        {
+          "id": "showHeadline",
+          "label": "Show Headline",
+          "type": "toggle",
+          "defaultValue": true
+        },
+        {
+          "id": "headlineSize",
+          "label": "Headline Size",
+          "type": "select",
+          "defaultValue": "large",
+          "dependsOn": {
+            "field": "showHeadline",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "medium",
+              "label": "Medium",
+              "value": "medium"
+            },
+            {
+              "id": "large",
+              "label": "Large",
+              "value": "large"
+            },
+            {
+              "id": "extra-large",
+              "label": "Extra Large",
+              "value": "extra-large"
+            }
+          ]
+        },
+        {
+          "id": "showSubtitle",
+          "label": "Show Subtitle",
+          "type": "toggle",
+          "defaultValue": true
+        },
+        {
+          "id": "showDescription",
+          "label": "Show Description",
+          "type": "toggle",
+          "defaultValue": true
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "label": "Visual Elements",
+      "description": "Images, videos, and visual components",
+      "fields": [
+        {
+          "id": "visualType",
+          "label": "Visual Type",
+          "type": "select",
+          "defaultValue": "image",
+          "options": [
+            {
+              "id": "none",
+              "label": "No Visual",
+              "value": "none",
+              "description": "Text-only hero"
+            },
+            {
+              "id": "image",
+              "label": "Hero Image",
+              "value": "image",
+              "description": "Static hero image"
+            },
+            {
+              "id": "video",
+              "label": "Background Video",
+              "value": "video",
+              "description": "Background video"
+            },
+            {
+              "id": "illustration",
+              "label": "Illustration",
+              "value": "illustration",
+              "description": "Custom illustration or graphic"
+            }
+          ]
+        },
+        {
+          "id": "visualPosition",
+          "label": "Visual Position",
+          "type": "select",
+          "defaultValue": "right",
+          "dependsOn": {
+            "field": "visualType",
+            "value": ["image", "illustration"]
+          },
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right"
+            },
+            {
+              "id": "background",
+              "label": "Background",
+              "value": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "label": "Call-to-Action",
+      "description": "Action buttons and links",
+      "fields": [
+        {
+          "id": "showPrimaryCTA",
+          "label": "Show Primary CTA",
+          "type": "toggle",
+          "defaultValue": true
+        },
+        {
+          "id": "showSecondaryCTA",
+          "label": "Show Secondary CTA",
+          "type": "toggle",
+          "defaultValue": false
+        },
+        {
+          "id": "ctaLayout",
+          "label": "CTA Layout",
+          "type": "select",
+          "defaultValue": "horizontal",
+          "dependsOn": {
+            "field": "showSecondaryCTA",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "horizontal",
+              "label": "Horizontal",
+              "value": "horizontal",
+              "description": "Side by side"
+            },
+            {
+              "id": "vertical",
+              "label": "Vertical",
+              "value": "vertical",
+              "description": "Stacked vertically"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "label": "Effects & Animation",
+      "description": "Visual effects and animations",
+      "fields": [
+        {
+          "id": "enableAnimations",
+          "label": "Enable Animations",
+          "type": "toggle",
+          "defaultValue": false
+        },
+        {
+          "id": "animationType",
+          "label": "Animation Type",
+          "type": "select",
+          "defaultValue": "fade-up",
+          "dependsOn": {
+            "field": "enableAnimations",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "fade-up",
+              "label": "Fade Up",
+              "value": "fade-up"
+            },
+            {
+              "id": "slide-in",
+              "label": "Slide In",
+              "value": "slide-in"
+            },
+            {
+              "id": "scale-in",
+              "label": "Scale In",
+              "value": "scale-in"
+            }
+          ]
+        },
+        {
+          "id": "backgroundOverlay",
+          "label": "Background Overlay",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Add dark/light overlay for better text readability"
+        }
+      ]
+    }
+  ]
+}

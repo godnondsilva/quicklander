@@ -1,0 +1,186 @@
+{
+  "id": "services",
+  "name": "Services/Products",
+  "description": "Showcase services or products with pricing and details",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Service presentation layout",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "cards",
+          "options": [
+            {
+              "id": "cards",
+              "label": "Card Layout",
+              "value": "cards",
+              "description": "Service/product cards in grid"
+            },
+            {
+              "id": "list",
+              "label": "List Layout",
+              "value": "list",
+              "description": "Comprehensive list with descriptions"
+            },
+            {
+              "id": "table",
+              "label": "Comparison Table",
+              "value": "table",
+              "description": "Feature comparison table"
+            },
+            {
+              "id": "masonry",
+              "label": "Masonry Grid",
+              "value": "masonry",
+              "description": "Pinterest-style grid layout"
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "label": "Number of Columns",
+          "type": "select",
+          "defaultValue": "3",
+          "dependsOn": {
+            "field": "layoutType",
+            "value": ["cards", "masonry"]
+          },
+          "options": [
+            {
+              "id": "2",
+              "label": "2 Columns",
+              "value": "2"
+            },
+            {
+              "id": "3",
+              "label": "3 Columns",
+              "value": "3"
+            },
+            {
+              "id": "4",
+              "label": "4 Columns",
+              "value": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "label": "Content",
+      "description": "Service information and details",
+      "fields": [
+        {
+          "id": "showPricing",
+          "label": "Show Pricing",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include pricing information"
+        },
+        {
+          "id": "pricingStyle",
+          "label": "Pricing Style",
+          "type": "select",
+          "defaultValue": "badge",
+          "dependsOn": {
+            "field": "showPricing",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "badge",
+              "label": "Price Badge",
+              "value": "badge"
+            },
+            {
+              "id": "inline",
+              "label": "Inline Text",
+              "value": "inline"
+            },
+            {
+              "id": "prominent",
+              "label": "Prominent Display",
+              "value": "prominent"
+            }
+          ]
+        },
+        {
+          "id": "showCategories",
+          "label": "Show Categories",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Organize services by categories/types"
+        },
+        {
+          "id": "showFeatures",
+          "label": "Show Feature Lists",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include feature/benefit lists"
+        },
+        {
+          "id": "showCTA",
+          "label": "Show Call-to-Action",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include action buttons for each service"
+        },
+        {
+          "id": "ctaText",
+          "label": "CTA Text",
+          "type": "text",
+          "defaultValue": "Learn More",
+          "dependsOn": {
+            "field": "showCTA",
+            "value": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "label": "Filtering & Navigation",
+      "description": "Service filtering and navigation options",
+      "fields": [
+        {
+          "id": "enableFiltering",
+          "label": "Enable Filtering",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Allow users to filter services by category"
+        },
+        {
+          "id": "filterStyle",
+          "label": "Filter Style",
+          "type": "select",
+          "defaultValue": "tabs",
+          "dependsOn": {
+            "field": "enableFiltering",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "tabs",
+              "label": "Tab Navigation",
+              "value": "tabs"
+            },
+            {
+              "id": "buttons",
+              "label": "Filter Buttons",
+              "value": "buttons"
+            },
+            {
+              "id": "dropdown",
+              "label": "Dropdown Menu",
+              "value": "dropdown"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

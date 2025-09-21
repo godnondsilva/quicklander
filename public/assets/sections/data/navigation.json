@@ -1,0 +1,282 @@
+{
+  "id": "navigation",
+  "name": "Navigation",
+  "description": "Header navigation bar with flexible layout options",
+  "configGroups": [
+    {
+      "id": "logo",
+      "label": "Logo",
+      "description": "Brand logo configuration",
+      "fields": [
+        {
+          "id": "showLogo",
+          "label": "Show Logo",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display brand logo in navigation"
+        },
+        {
+          "id": "logoPosition",
+          "label": "Logo Position",
+          "type": "select",
+          "defaultValue": "left",
+          "dependsOn": {
+            "field": "showLogo",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left",
+              "description": "Position logo on the left side"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center",
+              "description": "Center the logo"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right",
+              "description": "Position logo on the right side"
+            }
+          ]
+        },
+        {
+          "id": "logoSize",
+          "label": "Logo Size",
+          "type": "select",
+          "defaultValue": "medium",
+          "dependsOn": {
+            "field": "showLogo",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "small",
+              "label": "Small",
+              "value": "small"
+            },
+            {
+              "id": "medium",
+              "label": "Medium",
+              "value": "medium"
+            },
+            {
+              "id": "large",
+              "label": "Large",
+              "value": "large"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "label": "Navigation Links",
+      "description": "Main navigation menu configuration",
+      "fields": [
+        {
+          "id": "showNavigation",
+          "label": "Show Navigation Links",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display navigation menu"
+        },
+        {
+          "id": "navigationPosition",
+          "label": "Navigation Position",
+          "type": "select",
+          "defaultValue": "center",
+          "dependsOn": {
+            "field": "showNavigation",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left",
+              "description": "Position navigation on the left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center",
+              "description": "Center the navigation"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right",
+              "description": "Position navigation on the right"
+            }
+          ]
+        },
+        {
+          "id": "navigationStyle",
+          "label": "Navigation Style",
+          "type": "select",
+          "defaultValue": "horizontal",
+          "dependsOn": {
+            "field": "showNavigation",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "horizontal",
+              "label": "Horizontal",
+              "value": "horizontal",
+              "description": "Traditional horizontal menu"
+            },
+            {
+              "id": "dropdown",
+              "label": "With Dropdowns",
+              "value": "dropdown",
+              "description": "Include dropdown submenus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "label": "Call-to-Action Button",
+      "description": "Primary action button in navigation",
+      "fields": [
+        {
+          "id": "showCTA",
+          "label": "Show CTA Button",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Display call-to-action button"
+        },
+        {
+          "id": "ctaPosition",
+          "label": "CTA Position",
+          "type": "select",
+          "defaultValue": "right",
+          "dependsOn": {
+            "field": "showCTA",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left",
+              "description": "Position CTA on the left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center",
+              "description": "Center the CTA"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right",
+              "description": "Position CTA on the right"
+            }
+          ]
+        },
+        {
+          "id": "ctaStyle",
+          "label": "CTA Style",
+          "type": "select",
+          "defaultValue": "primary",
+          "dependsOn": {
+            "field": "showCTA",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "primary",
+              "label": "Primary Button",
+              "value": "primary",
+              "description": "Prominent primary button"
+            },
+            {
+              "id": "outline",
+              "label": "Outline Button",
+              "value": "outline",
+              "description": "Outlined button style"
+            },
+            {
+              "id": "link",
+              "label": "Link Style",
+              "value": "link",
+              "description": "Simple link appearance"
+            }
+          ]
+        },
+        {
+          "id": "ctaText",
+          "label": "CTA Text",
+          "type": "text",
+          "defaultValue": "Get Started",
+          "dependsOn": {
+            "field": "showCTA",
+            "value": true
+          },
+          "description": "Text displayed on the CTA button"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile Settings",
+      "description": "Mobile-specific navigation options",
+      "fields": [
+        {
+          "id": "mobileMenu",
+          "label": "Mobile Menu Type",
+          "type": "select",
+          "defaultValue": "hamburger",
+          "options": [
+            {
+              "id": "hamburger",
+              "label": "Hamburger Menu",
+              "value": "hamburger",
+              "description": "Traditional hamburger menu icon"
+            },
+            {
+              "id": "fullscreen",
+              "label": "Full Screen Overlay",
+              "value": "fullscreen",
+              "description": "Full screen navigation overlay"
+            },
+            {
+              "id": "drawer",
+              "label": "Side Drawer",
+              "value": "drawer",
+              "description": "Slide-out side drawer menu"
+            }
+          ]
+        },
+        {
+          "id": "mobileLogoPosition",
+          "label": "Mobile Logo Position",
+          "type": "select",
+          "defaultValue": "left",
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

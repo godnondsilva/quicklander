@@ -1,0 +1,23 @@
+[
+  {
+    "id": "saas-startup",
+    "title": "SaaS Startup",
+    "description": "Perfect for software companies and tech startups. Includes pricing, features, and testimonials sections.",
+    "author": "Quicklander Team",
+    "tags": ["saas", "startup", "pricing", "features", "testimonials"]
+  },
+  {
+    "id": "creative-agency",
+    "title": "Creative Agency",
+    "description": "Designed for creative agencies, design studios, and freelancers. Showcases portfolio and services beautifully.",
+    "author": "Design Pro",
+    "tags": ["creative", "agency", "portfolio", "services", "design"]
+  },
+  {
+    "id": "ecommerce-store",
+    "title": "E-commerce Store",
+    "description": "Perfect for online stores and retail businesses. Features product showcase, pricing, and customer reviews.",
+    "author": "Commerce Expert",
+    "tags": ["ecommerce", "store", "retail", "pricing", "products"]
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "id": "creative-agency",
+  "template": {
+    "generalSettings": {
+      "brandName": "Creative Studio",
+      "industry": "Creative/Design",
+      "colorScheme": "Black & Gold (Luxury)",
+      "style": "Creative/Artistic",
+      "techStack": "HTML + CSS + JavaScript",
+      "primaryCTA": "View Our Work",
+      "targetAudience": "businesses needing creative design and branding services"
+    },
+    "activeSections": [
+      {
+        "id": "navigation-1",
+        "type": "navigation",
+        "config": {
+          "showLogo": true,
+          "logoPosition": "left",
+          "logoSize": "large",
+          "showNavigation": true,
+          "navigationPosition": "right",
+          "navigationStyle": "horizontal",
+          "showCTA": false,
+          "mobileMenu": "slide",
+          "mobileLogoPosition": "center"
+        },
+        "order": 0,
+        "visible": true
+      },
+      {
+        "id": "hero-1",
+        "type": "hero",
+        "config": {
+          "layoutType": "centered",
+          "contentAlignment": "center",
+          "heightType": "viewport",
+          "showHeadline": true,
+          "headlineSize": "extra-large",
+          "showSubtitle": true,
+          "showDescription": true,
+          "visualType": "video",
+          "visualPosition": "background",
+          "showPrimaryCTA": true,
+          "primaryCTAText": "View Our Work",
+          "showSecondaryCTA": true,
+          "secondaryCTAText": "Get In Touch",
+          "ctaLayout": "horizontal",
+          "enableAnimations": true,
+          "animationType": "fade-up",
+          "backgroundOverlay": true
+        },
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "services-1",
+        "type": "services",
+        "config": {
+          "layoutType": "cards",
+          "columns": "3",
+          "showPricing": false,
+          "showCategories": true,
+          "showFeatures": true,
+          "showCTA": true,
+          "ctaText": "Learn More",
+          "enableFiltering": false
+        },
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "features-1",
+        "type": "features",
+        "config": {
+          "layoutType": "alternating",
+          "alignment": "left",
+          "showIcons": false,
+          "showImages": true,
+          "imagePosition": "left",
+          "showDescriptions": true,
+          "cardStyle": "flat",
+          "hoverEffects": true,
+          "spacing": "spacious"
+        },
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "testimonials-1",
+        "type": "testimonials",
+        "config": {
+          "layoutType": "carousel",
+          "autoplay": true,
+          "showPhotos": true,
+          "photoStyle": "circle",
+          "showCompanyLogos": false,
+          "showRatings": false,
+          "showJobTitles": true,
+          "quoteStyle": "italic",
+          "includeVideoTestimonials": false
+        },
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "contact-1",
+        "type": "contact",
+        "config": {
+          "layoutType": "split",
+          "backgroundStyle": "light",
+          "showContactForm": true,
+          "formStyle": "detailed",
+          "formFields": ["name", "email", "company", "message"],
+          "showContactInfo": true,
+          "showAddress": true,
+          "showPhone": true,
+          "showEmail": true,
+          "showHours": false,
+          "showSocialLinks": true,
+          "socialStyle": "icons",
+          "socialPlatforms": ["instagram", "behance", "dribbble"],
+          "showPrimaryCTA": true,
+          "primaryCTAText": "Start Project",
+          "showSecondaryCTA": false,
+          "ctaLayout": "horizontal"
+        },
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "footer-1",
+        "type": "footer",
+        "config": {
+          "layoutType": "simple",
+          "alignment": "center",
+          "showLogo": true,
+          "logoPosition": "center",
+          "showTagline": true,
+          "showCopyright": true,
+          "showNavigation": false,
+          "showSocialLinks": true,
+          "socialPosition": "bottom-center",
+          "socialStyle": "filled",
+          "showLegalLinks": true,
+          "legalPosition": "inline",
+          "legalLinks": ["privacy", "terms"],
+          "showNewsletter": false
+        },
+        "order": 6,
+        "visible": true
+      }
+    ]
+  }
+}

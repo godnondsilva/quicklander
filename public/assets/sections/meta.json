@@ -1,0 +1,58 @@
+[
+  {
+    "id": "navigation",
+    "name": "Navigation",
+    "description": "Top navigation bar with menu items and branding",
+    "category": "structural",
+    "order": 1
+  },
+  {
+    "id": "hero",
+    "name": "Hero Section",
+    "description": "Main banner/header section with flexible layout options",
+    "category": "content",
+    "order": 2
+  },
+  {
+    "id": "features",
+    "name": "Features",
+    "description": "Showcase key features and benefits of your product/service",
+    "category": "content",
+    "order": 3
+  },
+  {
+    "id": "services",
+    "name": "Services",
+    "description": "Display your services or offerings in an organized layout",
+    "category": "content",
+    "order": 4
+  },
+  {
+    "id": "testimonials",
+    "name": "Testimonials",
+    "description": "Customer reviews and testimonials to build trust",
+    "category": "social-proof",
+    "order": 5
+  },
+  {
+    "id": "pricing",
+    "name": "Pricing",
+    "description": "Pricing plans and packages for your products/services",
+    "category": "content",
+    "order": 6
+  },
+  {
+    "id": "contact",
+    "name": "Contact",
+    "description": "Contact form and information for user inquiries",
+    "category": "interaction",
+    "order": 7
+  },
+  {
+    "id": "footer",
+    "name": "Footer",
+    "description": "Bottom section with links, copyright, and additional info",
+    "category": "structural",
+    "order": 8
+  }
+]

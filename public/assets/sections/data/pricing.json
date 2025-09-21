@@ -1,0 +1,283 @@
+{
+  "id": "pricing",
+  "name": "Pricing",
+  "description": "Pricing plans and packages with flexible display options",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Pricing display layout and structure",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "cards",
+          "options": [
+            {
+              "id": "simple",
+              "label": "Simple Pricing",
+              "value": "simple",
+              "description": "Basic pricing display"
+            },
+            {
+              "id": "cards",
+              "label": "Pricing Cards",
+              "value": "cards",
+              "description": "Multiple pricing tiers in cards"
+            },
+            {
+              "id": "table",
+              "label": "Comparison Table",
+              "value": "table",
+              "description": "Detailed feature comparison table"
+            },
+            {
+              "id": "toggle",
+              "label": "Toggle Plans",
+              "value": "toggle",
+              "description": "Switch between monthly/annual"
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "label": "Number of Plans",
+          "type": "select",
+          "defaultValue": "3",
+          "dependsOn": {
+            "field": "layoutType",
+            "value": ["cards", "table"]
+          },
+          "options": [
+            {
+              "id": "2",
+              "label": "2 Plans",
+              "value": "2"
+            },
+            {
+              "id": "3",
+              "label": "3 Plans",
+              "value": "3"
+            },
+            {
+              "id": "4",
+              "label": "4 Plans",
+              "value": "4"
+            },
+            {
+              "id": "5",
+              "label": "5+ Plans",
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "alignment",
+          "label": "Content Alignment",
+          "type": "select",
+          "defaultValue": "center",
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "label": "Features & Content",
+      "description": "Pricing plan features and information",
+      "fields": [
+        {
+          "id": "showPopularBadge",
+          "label": "Show Popular Badge",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Highlight recommended plan with badge"
+        },
+        {
+          "id": "popularBadgeText",
+          "label": "Popular Badge Text",
+          "type": "text",
+          "defaultValue": "Most Popular",
+          "dependsOn": {
+            "field": "showPopularBadge",
+            "value": true
+          }
+        },
+        {
+          "id": "showAnnualDiscount",
+          "label": "Show Annual Discount",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Display annual vs monthly pricing with savings"
+        },
+        {
+          "id": "discountPercentage",
+          "label": "Annual Discount %",
+          "type": "number",
+          "defaultValue": 20,
+          "dependsOn": {
+            "field": "showAnnualDiscount",
+            "value": true
+          }
+        },
+        {
+          "id": "showFeatureList",
+          "label": "Show Feature Lists",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include feature lists for each plan"
+        },
+        {
+          "id": "featureStyle",
+          "label": "Feature List Style",
+          "type": "select",
+          "defaultValue": "checkmarks",
+          "dependsOn": {
+            "field": "showFeatureList",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "checkmarks",
+              "label": "With Checkmarks",
+              "value": "checkmarks"
+            },
+            {
+              "id": "bullets",
+              "label": "Bullet Points",
+              "value": "bullets"
+            },
+            {
+              "id": "icons",
+              "label": "Custom Icons",
+              "value": "icons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "label": "Call-to-Action",
+      "description": "Pricing action buttons and links",
+      "fields": [
+        {
+          "id": "ctaStyle",
+          "label": "CTA Button Style",
+          "type": "select",
+          "defaultValue": "primary",
+          "options": [
+            {
+              "id": "primary",
+              "label": "Primary Button",
+              "value": "primary"
+            },
+            {
+              "id": "outline",
+              "label": "Outline Button",
+              "value": "outline"
+            },
+            {
+              "id": "link",
+              "label": "Text Link",
+              "value": "link"
+            }
+          ]
+        },
+        {
+          "id": "ctaText",
+          "label": "Default CTA Text",
+          "type": "text",
+          "defaultValue": "Get Started",
+          "description": "Default text for pricing CTAs"
+        },
+        {
+          "id": "showSecondaryAction",
+          "label": "Show Secondary Action",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Add secondary action like 'Contact Sales'"
+        },
+        {
+          "id": "secondaryActionText",
+          "label": "Secondary Action Text",
+          "type": "text",
+          "defaultValue": "Contact Sales",
+          "dependsOn": {
+            "field": "showSecondaryAction",
+            "value": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "label": "Billing Options",
+      "description": "Billing period and payment options",
+      "fields": [
+        {
+          "id": "showBillingToggle",
+          "label": "Show Billing Toggle",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Toggle between monthly/annual billing"
+        },
+        {
+          "id": "defaultBilling",
+          "label": "Default Billing Period",
+          "type": "select",
+          "defaultValue": "monthly",
+          "dependsOn": {
+            "field": "showBillingToggle",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "monthly",
+              "label": "Monthly",
+              "value": "monthly"
+            },
+            {
+              "id": "annual",
+              "label": "Annual",
+              "value": "annual"
+            }
+          ]
+        },
+        {
+          "id": "showCurrency",
+          "label": "Show Currency Symbol",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display currency symbol with prices"
+        },
+        {
+          "id": "currencySymbol",
+          "label": "Currency Symbol",
+          "type": "text",
+          "defaultValue": "$",
+          "dependsOn": {
+            "field": "showCurrency",
+            "value": true
+          }
+        }
+      ]
+    }
+  ]
+}

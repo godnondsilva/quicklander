@@ -1,0 +1,459 @@
+{
+  "id": "footer",
+  "name": "Footer",
+  "description": "Website footer with links, information, and legal content",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Footer structure and layout",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "multi-column",
+          "options": [
+            {
+              "id": "simple",
+              "label": "Simple Footer",
+              "value": "simple",
+              "description": "Basic footer with essential links"
+            },
+            {
+              "id": "multi-column",
+              "label": "Multi-column",
+              "value": "multi-column",
+              "description": "Organized in multiple columns"
+            },
+            {
+              "id": "centered",
+              "label": "Centered",
+              "value": "centered",
+              "description": "Centered content layout"
+            },
+            {
+              "id": "mega",
+              "label": "Mega Footer",
+              "value": "mega",
+              "description": "Comprehensive footer with many links"
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "label": "Number of Columns",
+          "type": "select",
+          "defaultValue": "4",
+          "dependsOn": {
+            "field": "layoutType",
+            "value": ["multi-column", "mega"]
+          },
+          "options": [
+            {
+              "id": "2",
+              "label": "2 Columns",
+              "value": "2"
+            },
+            {
+              "id": "3",
+              "label": "3 Columns",
+              "value": "3"
+            },
+            {
+              "id": "4",
+              "label": "4 Columns",
+              "value": "4"
+            },
+            {
+              "id": "5",
+              "label": "5 Columns",
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "alignment",
+          "label": "Content Alignment",
+          "type": "select",
+          "defaultValue": "left",
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "branding",
+      "label": "Branding",
+      "description": "Logo and brand information",
+      "fields": [
+        {
+          "id": "showLogo",
+          "label": "Show Logo",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display brand logo in footer"
+        },
+        {
+          "id": "logoPosition",
+          "label": "Logo Position",
+          "type": "select",
+          "defaultValue": "left",
+          "dependsOn": {
+            "field": "showLogo",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "left",
+              "label": "Left Side",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            },
+            {
+              "id": "top",
+              "label": "Top of Footer",
+              "value": "top"
+            }
+          ]
+        },
+        {
+          "id": "showTagline",
+          "label": "Show Tagline",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include company tagline or description"
+        },
+        {
+          "id": "showCopyright",
+          "label": "Show Copyright",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display copyright notice"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "label": "Navigation",
+      "description": "Footer links and navigation",
+      "fields": [
+        {
+          "id": "showNavigation",
+          "label": "Show Navigation Links",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include site navigation links"
+        },
+        {
+          "id": "navigationStyle",
+          "label": "Navigation Style",
+          "type": "select",
+          "defaultValue": "grouped",
+          "dependsOn": {
+            "field": "showNavigation",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "simple",
+              "label": "Simple List",
+              "value": "simple",
+              "description": "Basic list of links"
+            },
+            {
+              "id": "grouped",
+              "label": "Grouped by Category",
+              "value": "grouped",
+              "description": "Links organized by categories"
+            },
+            {
+              "id": "inline",
+              "label": "Inline Links",
+              "value": "inline",
+              "description": "Links in a single row"
+            }
+          ]
+        },
+        {
+          "id": "linkCategories",
+          "label": "Link Categories",
+          "type": "multiselect",
+          "defaultValue": ["company", "products", "support"],
+          "dependsOn": {
+            "field": "navigationStyle",
+            "value": "grouped"
+          },
+          "options": [
+            {
+              "id": "company",
+              "label": "Company",
+              "value": "company"
+            },
+            {
+              "id": "products",
+              "label": "Products",
+              "value": "products"
+            },
+            {
+              "id": "support",
+              "label": "Support",
+              "value": "support"
+            },
+            {
+              "id": "resources",
+              "label": "Resources",
+              "value": "resources"
+            },
+            {
+              "id": "legal",
+              "label": "Legal",
+              "value": "legal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "label": "Social Media",
+      "description": "Social media links and integration",
+      "fields": [
+        {
+          "id": "showSocialLinks",
+          "label": "Show Social Links",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include social media icons/links"
+        },
+        {
+          "id": "socialPosition",
+          "label": "Social Links Position",
+          "type": "select",
+          "defaultValue": "top-right",
+          "dependsOn": {
+            "field": "showSocialLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "top-left",
+              "label": "Top Left",
+              "value": "top-left"
+            },
+            {
+              "id": "top-right",
+              "label": "Top Right",
+              "value": "top-right"
+            },
+            {
+              "id": "bottom-center",
+              "label": "Bottom Center",
+              "value": "bottom-center"
+            },
+            {
+              "id": "separate-row",
+              "label": "Separate Row",
+              "value": "separate-row"
+            }
+          ]
+        },
+        {
+          "id": "socialStyle",
+          "label": "Social Link Style",
+          "type": "select",
+          "defaultValue": "icons",
+          "dependsOn": {
+            "field": "showSocialLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "icons",
+              "label": "Icon Only",
+              "value": "icons"
+            },
+            {
+              "id": "filled",
+              "label": "Filled Icons",
+              "value": "filled"
+            },
+            {
+              "id": "outlined",
+              "label": "Outlined Icons",
+              "value": "outlined"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "label": "Legal Links",
+      "description": "Privacy, terms, and legal information",
+      "fields": [
+        {
+          "id": "showLegalLinks",
+          "label": "Show Legal Links",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include privacy policy, terms, etc."
+        },
+        {
+          "id": "legalPosition",
+          "label": "Legal Links Position",
+          "type": "select",
+          "defaultValue": "bottom",
+          "dependsOn": {
+            "field": "showLegalLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "top",
+              "label": "Top of Footer",
+              "value": "top"
+            },
+            {
+              "id": "bottom",
+              "label": "Bottom of Footer",
+              "value": "bottom"
+            },
+            {
+              "id": "inline",
+              "label": "Inline with Copyright",
+              "value": "inline"
+            }
+          ]
+        },
+        {
+          "id": "legalLinks",
+          "label": "Legal Link Types",
+          "type": "multiselect",
+          "defaultValue": ["privacy", "terms", "cookies"],
+          "dependsOn": {
+            "field": "showLegalLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "privacy",
+              "label": "Privacy Policy",
+              "value": "privacy"
+            },
+            {
+              "id": "terms",
+              "label": "Terms of Service",
+              "value": "terms"
+            },
+            {
+              "id": "cookies",
+              "label": "Cookie Policy",
+              "value": "cookies"
+            },
+            {
+              "id": "gdpr",
+              "label": "GDPR Compliance",
+              "value": "gdpr"
+            },
+            {
+              "id": "accessibility",
+              "label": "Accessibility",
+              "value": "accessibility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "label": "Newsletter",
+      "description": "Email newsletter signup",
+      "fields": [
+        {
+          "id": "showNewsletter",
+          "label": "Show Newsletter Signup",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include newsletter subscription form"
+        },
+        {
+          "id": "newsletterPosition",
+          "label": "Newsletter Position",
+          "type": "select",
+          "defaultValue": "top",
+          "dependsOn": {
+            "field": "showNewsletter",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "top",
+              "label": "Top of Footer",
+              "value": "top"
+            },
+            {
+              "id": "sidebar",
+              "label": "Side Column",
+              "value": "sidebar"
+            },
+            {
+              "id": "banner",
+              "label": "Full Width Banner",
+              "value": "banner"
+            }
+          ]
+        },
+        {
+          "id": "newsletterStyle",
+          "label": "Newsletter Style",
+          "type": "select",
+          "defaultValue": "inline",
+          "dependsOn": {
+            "field": "showNewsletter",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "inline",
+              "label": "Inline Form",
+              "value": "inline",
+              "description": "Email input with button side by side"
+            },
+            {
+              "id": "stacked",
+              "label": "Stacked Form",
+              "value": "stacked",
+              "description": "Email input above button"
+            },
+            {
+              "id": "minimal",
+              "label": "Minimal",
+              "value": "minimal",
+              "description": "Simple text link to subscribe"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

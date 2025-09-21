@@ -1,0 +1,213 @@
+{
+  "id": "testimonials",
+  "name": "Testimonials",
+  "description": "Customer testimonials and reviews with various display options",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Testimonial display layout",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "grid",
+          "options": [
+            {
+              "id": "carousel",
+              "label": "Carousel",
+              "value": "carousel",
+              "description": "Sliding testimonial carousel"
+            },
+            {
+              "id": "grid",
+              "label": "Grid Layout",
+              "value": "grid",
+              "description": "Multiple testimonials in grid"
+            },
+            {
+              "id": "featured",
+              "label": "Single Featured",
+              "value": "featured",
+              "description": "One prominent testimonial"
+            },
+            {
+              "id": "masonry",
+              "label": "Masonry Grid",
+              "value": "masonry",
+              "description": "Pinterest-style varied heights"
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "label": "Number of Columns",
+          "type": "select",
+          "defaultValue": "3",
+          "dependsOn": {
+            "field": "layoutType",
+            "value": ["grid", "masonry"]
+          },
+          "options": [
+            {
+              "id": "2",
+              "label": "2 Columns",
+              "value": "2"
+            },
+            {
+              "id": "3",
+              "label": "3 Columns",
+              "value": "3"
+            },
+            {
+              "id": "4",
+              "label": "4 Columns",
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "autoplay",
+          "label": "Auto-play Carousel",
+          "type": "toggle",
+          "defaultValue": true,
+          "dependsOn": {
+            "field": "layoutType",
+            "value": "carousel"
+          },
+          "description": "Automatically advance carousel"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "label": "Content",
+      "description": "Testimonial content and elements",
+      "fields": [
+        {
+          "id": "showPhotos",
+          "label": "Show Customer Photos",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include customer photos/avatars"
+        },
+        {
+          "id": "photoStyle",
+          "label": "Photo Style",
+          "type": "select",
+          "defaultValue": "circle",
+          "dependsOn": {
+            "field": "showPhotos",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "circle",
+              "label": "Circular",
+              "value": "circle"
+            },
+            {
+              "id": "square",
+              "label": "Square",
+              "value": "square"
+            },
+            {
+              "id": "rounded",
+              "label": "Rounded Square",
+              "value": "rounded"
+            }
+          ]
+        },
+        {
+          "id": "showCompanyLogos",
+          "label": "Show Company Logos",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include company/brand logos"
+        },
+        {
+          "id": "showRatings",
+          "label": "Show Star Ratings",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include 5-star rating display"
+        },
+        {
+          "id": "showJobTitles",
+          "label": "Show Job Titles",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include customer job titles/roles"
+        },
+        {
+          "id": "quoteStyle",
+          "label": "Quote Style",
+          "type": "select",
+          "defaultValue": "quotes",
+          "options": [
+            {
+              "id": "quotes",
+              "label": "With Quote Marks",
+              "value": "quotes"
+            },
+            {
+              "id": "clean",
+              "label": "Clean Text",
+              "value": "clean"
+            },
+            {
+              "id": "italic",
+              "label": "Italic Style",
+              "value": "italic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Media",
+      "description": "Video and rich media testimonials",
+      "fields": [
+        {
+          "id": "includeVideoTestimonials",
+          "label": "Include Video Testimonials",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Embed video testimonials"
+        },
+        {
+          "id": "videoLayout",
+          "label": "Video Layout",
+          "type": "select",
+          "defaultValue": "modal",
+          "dependsOn": {
+            "field": "includeVideoTestimonials",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "inline",
+              "label": "Inline Videos",
+              "value": "inline",
+              "description": "Videos embedded in grid"
+            },
+            {
+              "id": "modal",
+              "label": "Modal Pop-up",
+              "value": "modal",
+              "description": "Videos open in modal overlay"
+            },
+            {
+              "id": "thumbnail",
+              "label": "Video Thumbnails",
+              "value": "thumbnail",
+              "description": "Thumbnail with play button"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

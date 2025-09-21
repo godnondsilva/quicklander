@@ -1,0 +1,364 @@
+{
+  "id": "contact",
+  "name": "Contact/CTA",
+  "description": "Contact information and final call-to-action section",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Contact section layout and structure",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "split",
+          "options": [
+            {
+              "id": "centered",
+              "label": "Centered",
+              "value": "centered",
+              "description": "Centered content layout"
+            },
+            {
+              "id": "split",
+              "label": "Split Layout",
+              "value": "split",
+              "description": "Contact form and info side by side"
+            },
+            {
+              "id": "full-width",
+              "label": "Full Width",
+              "value": "full-width",
+              "description": "Full width contact section"
+            },
+            {
+              "id": "banner",
+              "label": "CTA Banner",
+              "value": "banner",
+              "description": "Prominent call-to-action banner"
+            }
+          ]
+        },
+        {
+          "id": "backgroundStyle",
+          "label": "Background Style",
+          "type": "select",
+          "defaultValue": "light",
+          "options": [
+            {
+              "id": "light",
+              "label": "Light Background",
+              "value": "light"
+            },
+            {
+              "id": "dark",
+              "label": "Dark Background",
+              "value": "dark"
+            },
+            {
+              "id": "gradient",
+              "label": "Gradient Background",
+              "value": "gradient"
+            },
+            {
+              "id": "image",
+              "label": "Image Background",
+              "value": "image"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "label": "Contact Form",
+      "description": "Contact form configuration",
+      "fields": [
+        {
+          "id": "showContactForm",
+          "label": "Show Contact Form",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include contact form"
+        },
+        {
+          "id": "formStyle",
+          "label": "Form Style",
+          "type": "select",
+          "defaultValue": "simple",
+          "dependsOn": {
+            "field": "showContactForm",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "simple",
+              "label": "Simple Form",
+              "value": "simple",
+              "description": "Basic contact form with essential fields"
+            },
+            {
+              "id": "detailed",
+              "label": "Detailed Form",
+              "value": "detailed",
+              "description": "Comprehensive form with more fields"
+            },
+            {
+              "id": "newsletter",
+              "label": "Newsletter Signup",
+              "value": "newsletter",
+              "description": "Email subscription form"
+            }
+          ]
+        },
+        {
+          "id": "formFields",
+          "label": "Form Fields",
+          "type": "multiselect",
+          "defaultValue": ["name", "email", "message"],
+          "dependsOn": {
+            "field": "showContactForm",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "name",
+              "label": "Name",
+              "value": "name"
+            },
+            {
+              "id": "email",
+              "label": "Email",
+              "value": "email"
+            },
+            {
+              "id": "phone",
+              "label": "Phone",
+              "value": "phone"
+            },
+            {
+              "id": "company",
+              "label": "Company",
+              "value": "company"
+            },
+            {
+              "id": "subject",
+              "label": "Subject",
+              "value": "subject"
+            },
+            {
+              "id": "message",
+              "label": "Message",
+              "value": "message"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact-info",
+      "label": "Contact Information",
+      "description": "Contact details and information",
+      "fields": [
+        {
+          "id": "showContactInfo",
+          "label": "Show Contact Information",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Display contact details"
+        },
+        {
+          "id": "showAddress",
+          "label": "Show Address",
+          "type": "toggle",
+          "defaultValue": false,
+          "dependsOn": {
+            "field": "showContactInfo",
+            "value": true
+          },
+          "description": "Include physical address"
+        },
+        {
+          "id": "showPhone",
+          "label": "Show Phone",
+          "type": "toggle",
+          "defaultValue": true,
+          "dependsOn": {
+            "field": "showContactInfo",
+            "value": true
+          },
+          "description": "Include phone number"
+        },
+        {
+          "id": "showEmail",
+          "label": "Show Email",
+          "type": "toggle",
+          "defaultValue": true,
+          "dependsOn": {
+            "field": "showContactInfo",
+            "value": true
+          },
+          "description": "Include email address"
+        },
+        {
+          "id": "showHours",
+          "label": "Show Business Hours",
+          "type": "toggle",
+          "defaultValue": false,
+          "dependsOn": {
+            "field": "showContactInfo",
+            "value": true
+          },
+          "description": "Include operating hours"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "label": "Social Media",
+      "description": "Social media links and integration",
+      "fields": [
+        {
+          "id": "showSocialLinks",
+          "label": "Show Social Media Links",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include social media links"
+        },
+        {
+          "id": "socialStyle",
+          "label": "Social Link Style",
+          "type": "select",
+          "defaultValue": "icons",
+          "dependsOn": {
+            "field": "showSocialLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "icons",
+              "label": "Icon Only",
+              "value": "icons"
+            },
+            {
+              "id": "buttons",
+              "label": "Button Style",
+              "value": "buttons"
+            },
+            {
+              "id": "text",
+              "label": "Text Links",
+              "value": "text"
+            }
+          ]
+        },
+        {
+          "id": "socialPlatforms",
+          "label": "Social Platforms",
+          "type": "multiselect",
+          "defaultValue": ["facebook", "twitter", "linkedin"],
+          "dependsOn": {
+            "field": "showSocialLinks",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "facebook",
+              "label": "Facebook",
+              "value": "facebook"
+            },
+            {
+              "id": "twitter",
+              "label": "Twitter/X",
+              "value": "twitter"
+            },
+            {
+              "id": "instagram",
+              "label": "Instagram",
+              "value": "instagram"
+            },
+            {
+              "id": "linkedin",
+              "label": "LinkedIn",
+              "value": "linkedin"
+            },
+            {
+              "id": "youtube",
+              "label": "YouTube",
+              "value": "youtube"
+            },
+            {
+              "id": "tiktok",
+              "label": "TikTok",
+              "value": "tiktok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "label": "Call-to-Action",
+      "description": "Primary and secondary action buttons",
+      "fields": [
+        {
+          "id": "showPrimaryCTA",
+          "label": "Show Primary CTA",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include primary call-to-action button"
+        },
+        {
+          "id": "primaryCTAText",
+          "label": "Primary CTA Text",
+          "type": "text",
+          "defaultValue": "Get Started",
+          "dependsOn": {
+            "field": "showPrimaryCTA",
+            "value": true
+          }
+        },
+        {
+          "id": "showSecondaryCTA",
+          "label": "Show Secondary CTA",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include secondary call-to-action"
+        },
+        {
+          "id": "secondaryCTAText",
+          "label": "Secondary CTA Text",
+          "type": "text",
+          "defaultValue": "Learn More",
+          "dependsOn": {
+            "field": "showSecondaryCTA",
+            "value": true
+          }
+        },
+        {
+          "id": "ctaLayout",
+          "label": "CTA Layout",
+          "type": "select",
+          "defaultValue": "horizontal",
+          "dependsOn": {
+            "field": "showSecondaryCTA",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "horizontal",
+              "label": "Side by Side",
+              "value": "horizontal"
+            },
+            {
+              "id": "vertical",
+              "label": "Stacked",
+              "value": "vertical"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

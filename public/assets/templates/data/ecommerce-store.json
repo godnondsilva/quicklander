@@ -1,0 +1,179 @@
+{
+  "id": "ecommerce-store",
+  "template": {
+    "generalSettings": {
+      "brandName": "Your Store",
+      "industry": "E-commerce/Retail",
+      "colorScheme": "Green & White (Natural/Eco)",
+      "style": "E-commerce",
+      "techStack": "Next.js",
+      "primaryCTA": "Shop Now",
+      "targetAudience": "consumers looking for quality products online"
+    },
+    "activeSections": [
+      {
+        "id": "navigation-1",
+        "type": "navigation",
+        "config": {
+          "showLogo": true,
+          "logoPosition": "left",
+          "logoSize": "medium",
+          "showNavigation": true,
+          "navigationPosition": "center",
+          "navigationStyle": "horizontal",
+          "showCTA": true,
+          "ctaPosition": "right",
+          "ctaStyle": "primary",
+          "ctaText": "Shop Now",
+          "mobileMenu": "hamburger",
+          "mobileLogoPosition": "left"
+        },
+        "order": 0,
+        "visible": true
+      },
+      {
+        "id": "hero-1",
+        "type": "hero",
+        "config": {
+          "layoutType": "split",
+          "contentAlignment": "left",
+          "heightType": "auto",
+          "showHeadline": true,
+          "headlineSize": "large",
+          "showSubtitle": true,
+          "showDescription": true,
+          "visualType": "image",
+          "visualPosition": "right",
+          "showPrimaryCTA": true,
+          "primaryCTAText": "Shop Now",
+          "showSecondaryCTA": true,
+          "secondaryCTAText": "Browse Catalog",
+          "ctaLayout": "horizontal",
+          "enableAnimations": false,
+          "backgroundOverlay": false
+        },
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "services-1",
+        "type": "services",
+        "config": {
+          "layoutType": "cards",
+          "columns": "4",
+          "showPricing": true,
+          "pricingStyle": "prominent",
+          "showCategories": true,
+          "showFeatures": true,
+          "showCTA": true,
+          "ctaText": "Add to Cart",
+          "enableFiltering": true,
+          "filterStyle": "tabs"
+        },
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "features-1",
+        "type": "features",
+        "config": {
+          "layoutType": "grid",
+          "columns": "4",
+          "alignment": "center",
+          "showIcons": true,
+          "iconStyle": "outline",
+          "showImages": false,
+          "showDescriptions": true,
+          "cardStyle": "bordered",
+          "hoverEffects": true,
+          "spacing": "compact"
+        },
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "testimonials-1",
+        "type": "testimonials",
+        "config": {
+          "layoutType": "grid",
+          "columns": "4",
+          "showPhotos": true,
+          "photoStyle": "square",
+          "showCompanyLogos": false,
+          "showRatings": true,
+          "showJobTitles": false,
+          "quoteStyle": "clean",
+          "includeVideoTestimonials": false
+        },
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "pricing-1",
+        "type": "pricing",
+        "config": {
+          "layoutType": "simple",
+          "alignment": "center",
+          "showPopularBadge": false,
+          "showAnnualDiscount": false,
+          "showFeatureList": false,
+          "ctaStyle": "primary",
+          "ctaText": "Shop Now",
+          "showSecondaryAction": false,
+          "showBillingToggle": false,
+          "showCurrency": true,
+          "currencySymbol": "$"
+        },
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "contact-1",
+        "type": "contact",
+        "config": {
+          "layoutType": "full-width",
+          "backgroundStyle": "light",
+          "showContactForm": false,
+          "showContactInfo": false,
+          "showSocialLinks": true,
+          "socialStyle": "buttons",
+          "socialPlatforms": ["facebook", "instagram", "twitter"],
+          "showPrimaryCTA": true,
+          "primaryCTAText": "Shop Now",
+          "showSecondaryCTA": true,
+          "secondaryCTAText": "Join Newsletter",
+          "ctaLayout": "horizontal"
+        },
+        "order": 6,
+        "visible": true
+      },
+      {
+        "id": "footer-1",
+        "type": "footer",
+        "config": {
+          "layoutType": "multi-column",
+          "columns": "5",
+          "alignment": "left",
+          "showLogo": true,
+          "logoPosition": "left",
+          "showTagline": false,
+          "showCopyright": true,
+          "showNavigation": true,
+          "navigationStyle": "grouped",
+          "linkCategories": ["company", "products", "support", "resources"],
+          "showSocialLinks": true,
+          "socialPosition": "top-right",
+          "socialStyle": "icons",
+          "showLegalLinks": true,
+          "legalPosition": "bottom",
+          "legalLinks": ["privacy", "terms", "returns", "shipping"],
+          "showNewsletter": true,
+          "newsletterPosition": "banner",
+          "newsletterStyle": "inline"
+        },
+        "order": 7,
+        "visible": true
+      }
+    ]
+  }
+}

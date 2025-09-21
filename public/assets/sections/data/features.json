@@ -1,0 +1,246 @@
+{
+  "id": "features",
+  "name": "Features/About",
+  "description": "Showcase features or about information with flexible layouts",
+  "configGroups": [
+    {
+      "id": "layout",
+      "label": "Layout",
+      "description": "Overall section layout and structure",
+      "fields": [
+        {
+          "id": "layoutType",
+          "label": "Layout Type",
+          "type": "select",
+          "defaultValue": "grid",
+          "options": [
+            {
+              "id": "grid",
+              "label": "Grid Layout",
+              "value": "grid",
+              "description": "3-4 column grid of features"
+            },
+            {
+              "id": "list",
+              "label": "List Layout",
+              "value": "list",
+              "description": "Vertical list with icons"
+            },
+            {
+              "id": "alternating",
+              "label": "Alternating Sections",
+              "value": "alternating",
+              "description": "Left-right alternating content blocks"
+            },
+            {
+              "id": "carousel",
+              "label": "Carousel",
+              "value": "carousel",
+              "description": "Sliding carousel of features"
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "label": "Number of Columns",
+          "type": "select",
+          "defaultValue": "3",
+          "dependsOn": {
+            "field": "layoutType",
+            "value": "grid"
+          },
+          "options": [
+            {
+              "id": "2",
+              "label": "2 Columns",
+              "value": "2"
+            },
+            {
+              "id": "3",
+              "label": "3 Columns",
+              "value": "3"
+            },
+            {
+              "id": "4",
+              "label": "4 Columns",
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "alignment",
+          "label": "Content Alignment",
+          "type": "select",
+          "defaultValue": "center",
+          "options": [
+            {
+              "id": "left",
+              "label": "Left",
+              "value": "left"
+            },
+            {
+              "id": "center",
+              "label": "Center",
+              "value": "center"
+            },
+            {
+              "id": "right",
+              "label": "Right",
+              "value": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "label": "Content",
+      "description": "Content and visual elements",
+      "fields": [
+        {
+          "id": "showIcons",
+          "label": "Show Icons",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include relevant icons for each feature"
+        },
+        {
+          "id": "iconStyle",
+          "label": "Icon Style",
+          "type": "select",
+          "defaultValue": "filled",
+          "dependsOn": {
+            "field": "showIcons",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "filled",
+              "label": "Filled",
+              "value": "filled"
+            },
+            {
+              "id": "outline",
+              "label": "Outline",
+              "value": "outline"
+            },
+            {
+              "id": "gradient",
+              "label": "Gradient",
+              "value": "gradient"
+            }
+          ]
+        },
+        {
+          "id": "showImages",
+          "label": "Show Images",
+          "type": "toggle",
+          "defaultValue": false,
+          "description": "Include images or screenshots"
+        },
+        {
+          "id": "imagePosition",
+          "label": "Image Position",
+          "type": "select",
+          "defaultValue": "top",
+          "dependsOn": {
+            "field": "showImages",
+            "value": true
+          },
+          "options": [
+            {
+              "id": "top",
+              "label": "Above Text",
+              "value": "top"
+            },
+            {
+              "id": "left",
+              "label": "Left of Text",
+              "value": "left"
+            },
+            {
+              "id": "right",
+              "label": "Right of Text",
+              "value": "right"
+            },
+            {
+              "id": "background",
+              "label": "Background",
+              "value": "background"
+            }
+          ]
+        },
+        {
+          "id": "showDescriptions",
+          "label": "Show Descriptions",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Include detailed descriptions for features"
+        }
+      ]
+    },
+    {
+      "id": "styling",
+      "label": "Styling",
+      "description": "Visual appearance and effects",
+      "fields": [
+        {
+          "id": "cardStyle",
+          "label": "Card Style",
+          "type": "select",
+          "defaultValue": "elevated",
+          "options": [
+            {
+              "id": "flat",
+              "label": "Flat",
+              "value": "flat",
+              "description": "No border or shadow"
+            },
+            {
+              "id": "bordered",
+              "label": "Bordered",
+              "value": "bordered",
+              "description": "Simple border outline"
+            },
+            {
+              "id": "elevated",
+              "label": "Elevated",
+              "value": "elevated",
+              "description": "Drop shadow effect"
+            }
+          ]
+        },
+        {
+          "id": "hoverEffects",
+          "label": "Hover Effects",
+          "type": "toggle",
+          "defaultValue": true,
+          "description": "Add hover animations and effects"
+        },
+        {
+          "id": "spacing",
+          "label": "Spacing",
+          "type": "select",
+          "defaultValue": "normal",
+          "options": [
+            {
+              "id": "compact",
+              "label": "Compact",
+              "value": "compact"
+            },
+            {
+              "id": "normal",
+              "label": "Normal",
+              "value": "normal"
+            },
+            {
+              "id": "spacious",
+              "label": "Spacious",
+              "value": "spacious"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
